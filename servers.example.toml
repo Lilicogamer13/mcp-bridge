@@ -1,0 +1,8 @@
+[bridge]
+listen = "127.0.0.1:8734"
+token = "pick-something-long"
+
+[servers.example]
+command = ["my-mcp-server", "--stdio"]
+env = { SOME_VAR = "value" }
+# cwd = "/home/you/project"
